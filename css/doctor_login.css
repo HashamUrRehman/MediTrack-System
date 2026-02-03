@@ -1,0 +1,242 @@
+/* ===================================
+   MODERN MEDICAL THEME - DOCTOR LOGIN
+   =================================== */
+:root {
+    --primary-base: #F8FAFC;
+    --medical-teal: #005B96;
+    --soft-cyan: #48CAE4;
+    --glass-bg: rgba(255, 255, 255, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.4);
+    --radius-lg: 20px;
+    --radius-xl: 24px;
+    --shadow-xl: 0 16px 48px rgba(0, 91, 150, 0.15);
+    --transition-base: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --gradient-primary: linear-gradient(135deg, #005B96 0%, #003D5C 100%);
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--primary-base);
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+}
+
+/* --- REUSING INDEX HEADER STYLES --- */
+.glass-header {
+    background: var(--glass-bg);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--glass-border);
+    padding: 15px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+    font-size: 22px;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.logo-icon {
+    width: 40px;
+    height: 40px;
+    background: var(--gradient-primary);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    -webkit-text-fill-color: white;
+}
+
+/* --- LOGIN SPECIFIC LAYOUT --- */
+.login-page {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 80px;
+    position: relative;
+}
+
+/* Background Orbs from Index */
+.hero-background {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+}
+
+.gradient-orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.25;
+}
+
+.orb-1 { width: 400px; height: 400px; background: var(--soft-cyan); top: -100px; left: -100px; }
+.orb-2 { width: 300px; height: 300px; background: var(--medical-teal); bottom: 10%; right: -50px; }
+
+/* The Glass Card */
+.glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-xl);
+    padding: 45px;
+    width: 100%;
+    max-width: 480px;
+    box-shadow: var(--shadow-xl);
+    text-align: center;
+    transition: transform var(--transition-base);
+}
+
+.glass-card:hover {
+    transform: translateY(-5px) scale(1.01);
+}
+
+/* 3D Icon Effect */
+.auth-icon-3d {
+    width: 80px;
+    height: 80px;
+    background: white;
+    border-radius: 20px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    color: var(--medical-teal);
+    box-shadow: 0 10px 25px rgba(0, 91, 150, 0.15);
+    position: relative;
+}
+
+.gradient-text {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+/* Form Styling */
+.login-form {
+    text-align: left;
+    margin-top: 30px;
+}
+
+.input-group { margin-bottom: 20px; }
+
+.input-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--medical-teal);
+    margin-bottom: 8px;
+    display: block;
+}
+
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-wrapper i {
+    position: absolute;
+    left: 15px;
+    color: var(--soft-cyan);
+}
+
+.input-wrapper input {
+    width: 100%;
+    padding: 14px 14px 14px 45px;
+    border: 2px solid transparent;
+    background: white;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 15px;
+    transition: all 0.3s;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.02);
+}
+
+.input-wrapper input:focus {
+    outline: none;
+    border-color: var(--soft-cyan);
+    box-shadow: 0 0 0 4px rgba(72, 202, 228, 0.1);
+}
+
+/* Button Styling matching Index */
+.btn-submit {
+    width: 100%;
+    background: var(--gradient-primary);
+    color: white;
+    border: none;
+    padding: 16px;
+    border-radius: 14px;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+    box-shadow: 0 10px 20px rgba(0, 91, 150, 0.2);
+    transition: all 0.3s;
+}
+
+.btn-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 30px rgba(0, 91, 150, 0.3);
+}
+
+/* Footer Chips */
+.role-grid {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.role-chip {
+    padding: 8px 16px;
+    background: rgba(0, 91, 150, 0.05);
+    border-radius: 30px;
+    text-decoration: none;
+    color: var(--medical-teal);
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.role-chip:hover {
+    background: var(--medical-teal);
+    color: white;
+}
+
+.modern-footer {
+    padding: 30px;
+    text-align: center;
+    color: #94A3B8;
+    font-size: 13px;
+}

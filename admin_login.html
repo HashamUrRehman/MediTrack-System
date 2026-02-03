@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediTrack - Admin Control Panel Login</title>
+    <link rel="stylesheet" href="css/admin_login.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="simple-header">
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-heartbeat"></i>
+                <span>MediTrack</span>
+            </div>
+            <nav class="auth-nav">
+                <a href="index.html" class="btn-back"><i class="fas fa-home"></i> Back to Home</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="login-container">
+        <div class="login-card admin-theme">
+            <div class="login-header">
+                <i class="fas fa-user-shield login-icon"></i> 
+                <h2>Admin Login</h2>
+                <p>Access the central control panel for management and reports.</p>
+            </div>
+            
+            <form action="/admin/dashboard" method="POST" class="login-form">
+                <div class="input-group">
+                    <label for="username"><i class="fas fa-user"></i> Admin Username</label>
+                    <input type="text" id="username" name="username" placeholder="e.g., system_manager" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="password"><i class="fas fa-lock"></i> Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter security password" required>
+                </div>
+                
+                <div class="form-options">
+                    <div class="remember-me">
+                        <input type="checkbox" id="remember" name="remember">
+                        <label for="remember">Remember Access</label>
+                    </div>
+                    <a href="#" class="forgot-password">Need Support?</a>
+                </div>
+                
+                <button type="submit" class="btn btn-primary btn-submit">
+                    <i class="fas fa-key"></i> Access Control Panel
+                </button>
+            </form>
+            
+            <div class="login-footer-links">
+                <p>Different Role? Login as:</p>
+                <div class="role-links">
+                    <a href="patient_login.html" class="role-link patient-link">Patient</a>
+                    <a href="doctor_login.html" class="role-link doctor-link">Doctor</a>
+                </div>
+            </div>
+        </div>
+        <div class="visual-pattern"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <i class="fas fa-heartbeat"></i>
+                    <span>MediTrack</span>
+                </div>
+                <p>Smart IoT-based health monitoring system for real-time patient care.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Access</h4>
+                <ul>
+                    <li><a href="patient_login.html">Patient Login</a></li>
+                    <li><a href="doctor_login.html">Doctor Login</a></li>
+                    <li><a href="admin_login.html">Admin Login</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i class="fas fa-envelope"></i> info@meditrack.com</li>
+                    <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Healthcare Innovation Center</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 MediTrack. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
